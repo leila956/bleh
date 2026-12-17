@@ -103,6 +103,11 @@ export const lang_info: Record<string, language> = {
 		by: ['evangelicgirl'],
 		last_updated: 'latest',
 	},
+	fr: {
+    name: Français
+    by: leila956
+    last_updated: 2026-12-17
+}
 };
 
 export interface language {
@@ -140,6 +145,7 @@ export const trans = {
 		de: ' und ',
 		es: ', y ',
 		pt: ' e ',
+		fr: ' et ',
 	},
 	or: {
 		// this is within a sentence
@@ -148,6 +154,7 @@ export const trans = {
 		en: ' or ',
 		es: ' o ',
 		pt: ' ou ',
+		fr: ' ou ',
 	},
 	page_templates: {
 		// these are used for browser tab titles
@@ -208,6 +215,7 @@ export const trans = {
 				pl: 'Brak odznak',
 				zh: '暂无徽章',
 				tr: 'Rozet Bulunamadı',
+				fr: 'Aucun badge'
 			},
 			reason: {
 				en: 'Become a sponsor to get a badge!',
@@ -220,6 +228,7 @@ export const trans = {
 				pl: 'Zostań sponosrem żeby otrzymać tę odznakę!',
 				zh: '成为赞助者以获得徽章！',
 				tr: 'Rozet kazanmak için sponsor ol!',
+				fr: 'Devenir sponsor pour obtenir un badge!',
 			},
 		},
 		'user-status-subscriber': {
@@ -235,6 +244,7 @@ export const trans = {
 				pl: 'Last.fm Pro',
 				zh: 'Last.fm Pro',
 				tr: 'Last.fm Pro',
+				fr: 'Last.fm Pro',
 			},
 			reason: {
 				en: 'Active Pro subscription',
@@ -247,6 +257,7 @@ export const trans = {
 				pl: 'Aktywna subskrypcja Pro',
 				zh: '有效的 Pro 订阅',
 				tr: 'Aktif Pro aboneliği',
+				fr: 'Abonnement Pro actif',
 			},
 		},
 		'user-status-staff': {
@@ -262,6 +273,7 @@ export const trans = {
 				pl: 'Personel',
 				zh: '官方成员',
 				tr: 'Personel',
+				fr: 'Personnel',
 			},
 			reason: {
 				en: 'Official member of Last.fm',
@@ -274,6 +286,7 @@ export const trans = {
 				pl: 'Oficjalny członek Last.fm',
 				zh: 'Last.fm 官方成员',
 				tr: 'Resmi Last.fm üyesi',
+				fr: 'Membre officiel de Last.fm',
 			},
 		},
 		'user-status-mod': {
@@ -289,6 +302,7 @@ export const trans = {
 				pl: 'Moderator',
 				zh: '版主',
 				tr: 'Moderatör',
+				fr: 'Modérateur',
 			},
 			reason: {
 				en: 'Official member of Last.fm',
@@ -301,6 +315,7 @@ export const trans = {
 				pl: 'Oficjalny członek Last.fm',
 				zh: 'Last.fm 官方成员',
 				tr: 'Resmi Last.fm üyesi',
+				fr: 'Membre officiel de Last.fm',
 			},
 		},
 		'user-status-alum': {
@@ -315,6 +330,7 @@ export const trans = {
 				pt: 'Formado',
 				zh: '往届成员',
 				tr: 'Mezun',
+				fr: 'Ancien membre',
 			},
 			reason: {
 				en: 'Former member of Last.fm',
@@ -327,6 +343,7 @@ export const trans = {
 				pl: 'Były członek Last.fm',
 				zh: '曾任 Last.fm 官方成员',
 				tr: 'Eski Last.fm üyesi',
+				fr: 'Ancien membre de Last.fm',
 			},
 		},
 		'label--fade': {
@@ -341,6 +358,7 @@ export const trans = {
 				pl: 'Obserwuje cię!',
 				zh: '关注了你！',
 				tr: 'Seni takip ediyor!',
+				fr: 'Ils vous suivent!',
 			},
 		},
 		contributor: {
@@ -355,6 +373,7 @@ export const trans = {
 				pl: 'Kontrybutor',
 				zh: '贡献者',
 				tr: 'Destekçi',
+				fr: 'Contributeur',
 			},
 			reason: {
 				en: 'Has worked on bleh or bwaa',
@@ -367,6 +386,7 @@ export const trans = {
 				pl: 'Pracowali nad bleh lub bwaa',
 				zh: '曾参与 bleh 或 bwaa 的开发工作',
 				tr: 'Bleh veya bwaa’da çalıştı',
+				fr: 'A contribué à bleh ou bwaa',
 			},
 		},
 		translation: {
@@ -382,6 +402,7 @@ export const trans = {
 				pl: 'Tłumaczenia',
 				zh: '翻译',
 				tr: 'Çeviriler',
+				fr: 'Traductions',
 			},
 		},
 		cat: {
@@ -397,6 +418,7 @@ export const trans = {
 				pl: 'Kotek!',
 				zh: '是一只小猫咪！！',
 				tr: 'Bu bir kedi!',
+				fr: 'C’est un chaton!',
 			},
 		},
 		sponsor: {
@@ -412,6 +434,7 @@ export const trans = {
 				pl: 'Sponsor',
 				zh: '赞助者',
 				tr: 'Sponsor',
+				fr: 'Sponsor',
 			},
 			reason: {
 				en: 'thank you from kate <3',
@@ -424,6 +447,7 @@ export const trans = {
 				pl: 'Podziękowania od kate <3',
 				zh: '来自 kate 的感谢 <3',
 				tr: 'kate’den teşekkürler <3',
+				fr: 'Merci de la part de kate <3',
 			},
 		},
 		cute: {
@@ -437,6 +461,7 @@ export const trans = {
 				sv: 'Exklusiv',
 				ru: 'Зарезервированный',
 				zh: '专属',
+				fr: 'Réservé',
 			},
 		},
 		reserved: {
@@ -451,6 +476,7 @@ export const trans = {
 				pl: 'Zarezerwowany',
 				zh: '专属',
 				tr: 'Seçkin',
+				fr: 'Réservé',
 			},
 		},
 	},
@@ -463,6 +489,9 @@ export const trans = {
 			it: 'Questo distintivo è riservato per {u}',
 			de: 'Dieses Abzeichen ist speziell für {u} reserviert.',
 			ru: 'Этот значок зарезервирован специально для {u}',
+			fr: 'Ce badge est spécialement réservé à {u}',
+		
+	
 		},
 		cute: {
 			// (female)
@@ -473,6 +502,7 @@ export const trans = {
 			it: 'Ha creato bleh', // it is a bit different, more as "created bleh" but it is neutral ~cuto
 			de: 'Entwickler von bleh',
 			ru: 'Создательница bleh',
+			fr: 'La créatrice de bleh',
 		},
 		sponsor: {
 			en: '{u} sponsors the development of bleh',
@@ -482,6 +512,7 @@ export const trans = {
 			it: '{u} sponsorizza lo sviluppo di bleh',
 			de: '{u} ist ein Sponsor von bleh',
 			ru: '{u} спонсирует разработку bleh',
+			fr: '{u} parrainent le développement de bleh'
 		},
 		contributor: {
 			en: '{u} contributed to the development of bleh',
@@ -491,6 +522,7 @@ export const trans = {
 			it: '{u} ha contribuito allo sviluppo di bleh',
 			de: '{u} hat bei der Entwicklung von bleh geholfen',
 			ru: '{u} помогали в разработке bleh',
+			fr: '{u} a contribué au développement de',
 		},
 		translation: {
 			en: '{u} helped in translating bleh',
@@ -500,6 +532,7 @@ export const trans = {
 			it: '{u} ha aiutato a tradurre bleh',
 			de: '{u} hat bei der Übersetzung von bleh geholfen',
 			ru: '{u} помогали в переводе bleh',
+			fr: '{u} a aidé à traduire bleh',
 		},
 	},
 	requires_higher_bleh_version: {
@@ -513,6 +546,7 @@ export const trans = {
 		pl: 'Wymaga nowszej wersji bleh',
 		zh: '需要更高版本的 bleh',
 		tr: 'Daha gelişmiş bleh versiyonu gerekiyor',
+		fr: 'Nécessite une version de bleh plus recente',
 	},
 	home: {
 		en: 'Home',
@@ -526,6 +560,7 @@ export const trans = {
 		pl: 'Dom',
 		zh: '概览',
 		tr: 'Anasayfa',
+		fr: 'Page d’accueil',
 	},
 	library: {
 		en: 'Library',
@@ -539,6 +574,7 @@ export const trans = {
 		pl: 'Biblioteka',
 		zh: '音乐库',
 		tr: 'Kitaplık',
+		fr: 'Bibliothèque',
 	},
 	playlists: {
 		en: 'Playlists',
@@ -552,6 +588,7 @@ export const trans = {
 		pl: 'Playlista',
 		zh: '播放列表',
 		tr: 'Çalma listeleri',
+		fr: 'Playlistes',
 	},
 	shouts: {
 		en: 'Shouts',
@@ -565,6 +602,7 @@ export const trans = {
 		pl: 'Wiadomości',
 		zh: '留言',
 		tr: 'Pano',
+		fr: 'Commentaires', // not sure how to go about this one but this is probably the closest thing
 	},
 	send_quickly_with: {
 		// send a shout quickly with (keyboard shortcut)
@@ -579,6 +617,7 @@ export const trans = {
 		pl: 'Wyślij szybko używając {kbd}',
 		zh: '使用 {kbd} 快速发送',
 		tr: '{kbd} ile hızlıca gönder',
+		fr: 'Envoyer rapidement un commentaire avec {kbd}',
 	},
 	cant_shout: {
 		en: 'You cannot leave shouts here',
@@ -592,6 +631,7 @@ export const trans = {
 		pl: 'Nie możesz zostawiać tu wiadomości',
 		zh: '此处无法留言哦',
 		tr: 'Buraya yorum yapamazsın',
+		fr: 'Vous ne pouvez pas laisser de commentaires ici.',
 	},
 	failed_to_send: {
 		en: 'Failed to send',
@@ -605,6 +645,7 @@ export const trans = {
 		pl: 'Błąd przy wysyłaniu',
 		zh: '发送失败',
 		tr: 'Gönderilemedi',
+		fr: 'Erreur de publication',
 	},
 	sent: {
 		en: 'Sent',
@@ -618,6 +659,7 @@ export const trans = {
 		pl: 'Wysłano',
 		zh: '已发送',
 		tr: 'Gönderildi',
+		fr: 'Envoyé',
 	},
 	single_shout: {
 		en: 'viewing a single shout',
@@ -631,6 +673,7 @@ export const trans = {
 		pl: 'Wyświetlanie jednej wiadomości',
 		zh: '正在查看单条留言',
 		tr: 'Tek bir yorum görüntüleniyor',
+		fr: 'Visualisation d’un seul message',
 	},
 	about: {
 		// about me panel
@@ -645,6 +688,7 @@ export const trans = {
 		pl: 'O mnie',
 		zh: '关于我',
 		tr: 'Hakkımda',
+		fr: 'À propos',
 	},
 	about_me_preview: {
 		// About Me
@@ -659,6 +703,7 @@ export const trans = {
 		pl: 'O mnie (podgląd)',
 		zh: '关于我 (预览)',
 		tr: 'Hakkımda',
+		fr: 'À propos {aperçu}',
 	},
 	no_about: {
 		// username
@@ -673,6 +718,9 @@ export const trans = {
 		pl: '{u} siedzi cicho',
 		zh: '{u} 还在保持神秘',
 		tr: '{u} sessiz görünüyor',
+		fr: '{u} gardent le silence.',
+
+	
 	},
 	edit_wiki: {
 		en: 'Edit wiki',
@@ -686,6 +734,8 @@ export const trans = {
 		pl: 'Edytuj wiki',
 		zh: '编辑 wiki',
 		tr: 'Wiki’yi düzenle',
+		fr: 'modifier le wiki',
+	
 	},
 	read_more: {
 		en: 'Read more',
@@ -699,6 +749,7 @@ export const trans = {
 		pl: 'Czytaj więcej',
 		zh: '阅读更多',
 		tr: 'Devamını oku',
+		fr: 'Lire plus',
 	},
 	read_less: {
 		// if pressing read more extended content
@@ -709,6 +760,7 @@ export const trans = {
 		it: 'Leggi meno',
 		pl: 'Czytaj mniej',
 		de: 'Weniger anzeigen',
+		fr: 'Lire moin',
 	},
 	refresh: {
 		en: 'Refresh',
@@ -722,6 +774,9 @@ export const trans = {
 		pl: 'Odśwież',
 		zh: '刷新',
 		tr: 'Yenile',
+		fr: 'Actualiser',
+
+	
 	},
 	refreshed: {
 		en: 'Refreshed',
@@ -735,6 +790,7 @@ export const trans = {
 		pl: 'Odświeżono',
 		zh: '已刷新',
 		tr: 'Yenilendi',
+		fr: 'Actualisé',
 	},
 	refresh_tracks: {
 		en: 'Refresh tracks',
@@ -748,6 +804,7 @@ export const trans = {
 		pl: 'Odśwież utwory',
 		zh: '刷新曲目',
 		tr: 'Parçaları yenile',
+		fr: 'Actualiser les pistes',
 	},
 	unavailable: {
 		en: 'Unavailable',
@@ -761,6 +818,7 @@ export const trans = {
 		pl: 'Niedostępne',
 		zh: '不可用',
 		tr: 'Mevcut değil',
+		fr: 'Indisponible',
 	},
 	obsess: {
 		en: 'Obsess',
@@ -773,6 +831,7 @@ export const trans = {
 		pl: 'Ustaw obsesję',
 		zh: '设为热播单曲',
 		tr: 'Tutku',
+		fr: 'Obséder',
 	},
 	set_obsession: {
 		en: 'Set obsession',
@@ -785,10 +844,12 @@ export const trans = {
 		ru: 'Отметить как одержимость',
 		pl: 'Ustaw jako obsesję',
 		tr: 'Tutkunu ayarla',
+		fr: 'Définissez un obsession',
 	},
 	delete_obsession: {
 		en: 'Delete obsession',
 		es: 'Eliminar obsesión',
+		fr: 'Supprimer l’obsession',
 	},
 	obsession_first: {
 		en: 'First to claim this obsession!',
@@ -801,6 +862,7 @@ export const trans = {
 		pl: 'Pierwszy w ustawieniu tej obsesji!',
 		zh: '你是首位将此设为热播单曲的人！',
 		tr: 'Bu tutkuyu ilk sahiplenen!',
+		fr: 'premier à revendiquer cette obsession!',
 	},
 	compare: {
 		en: 'Compare',
@@ -814,6 +876,7 @@ export const trans = {
 		pl: 'Porównaj',
 		zh: '对比',
 		tr: 'Karşılaştır',
+		fr: 'Comparer',
 	},
 	compare_plays: {
 		en: 'Compare plays',
@@ -827,6 +890,7 @@ export const trans = {
 		pl: 'Porównaj odtworzenia',
 		zh: '收听对比',
 		tr: 'Oynatmaları karşılaştır',
+		fr: 'Comparer écoutes',  
 	},
 	inverse_compare: {
 		name: {
@@ -840,6 +904,7 @@ export const trans = {
 			pl: 'Odwróć metodę porównania',
 			zh: '差异对比模式',
 			tr: 'Tersine karşılaştırma methodu',
+			fr: 'Comparaison inverse',
 		},
 		body: {
 			en: 'Show items you do not share instead',
@@ -852,6 +917,7 @@ export const trans = {
 			zh: '改为显示双方未共有的项目',
 			tr: 'Paylaşmadığınız öğeleri göster',
 			pl: 'Zamiast tego pokaż rzeczy, których nie udostępniasz',
+			fr: 'Montrer des items que vous ne partagez pas',
 		},
 	},
 	one_page: {
@@ -866,6 +932,7 @@ export const trans = {
 		pl: '1 strona',
 		zh: '1 页',
 		tr: '1 sayfa',
+		fr: '1 page',
 	},
 	count_pages: {
 		en: '{c} pages',
@@ -879,6 +946,7 @@ export const trans = {
 		pl: '{c} strony',
 		zh: '{c} 页',
 		tr: '{c} sayfa',
+		fr: '{c} page',
 	},
 	gathering_plays_for_user_pages: {
 		en: 'Gathering plays for {u} ({current_page}/{pages})',
@@ -891,6 +959,7 @@ export const trans = {
 		pl: 'Zbieranie odtworzeń dla {u} ({curremt_page}/{pages})',
 		zh: '正在获取 {u} 的播放记录 ({current_page}/{pages})',
 		tr: '{u} için oynatmalar toplanıyor',
+		fr: 'Rassemblons des écoutes pour {u} ({current_page}/{pages} ',
 	},
 	nothing_in_common: {
 		en: 'Nothing in common (๑-﹏-๑)',
@@ -903,7 +972,10 @@ export const trans = {
 		pl: 'Nic wspólnego (๑-﹏-๑)',
 		zh: '暂无共同点 (๑-﹏-๑)',
 		tr: 'Ortak hiçbir şey yok (๑-﹏-๑)',
-	},
+		fr: 'Rien en commun (๑-﹏-๑)'
+
+	
+    },
 	others_featured: {
 		// guest features on a song or album
 		en: 'Others featured',
@@ -929,6 +1001,7 @@ export const trans = {
 		pl: 'Twoje scrobbles',
 		zh: '你的 Scrobble 记录',
 		tr: 'Skroplamaların',
+		fr: 'vos scrobbles'.
 	},
 	play: {
 		// play a song
@@ -943,6 +1016,7 @@ export const trans = {
 		pl: 'Odtwórz',
 		zh: '播放',
 		tr: 'Sanatçıyı Çal',
+		fr: 'lecture',
 	},
 	plays: {
 		// your play count on a song or album or whatever
@@ -956,6 +1030,7 @@ export const trans = {
 		pl: 'Odtworzenia',
 		zh: '播放次数',
 		tr: 'skroplama',
+		fr: 'écoutes' // we dont really have a word for this, but this is close enough
 	},
 	try_again: {
 		en: 'Try again',
@@ -968,7 +1043,8 @@ export const trans = {
 		pl: 'Spróbuj ponownie',
 		zh: '重试',
 		tr: 'Yeniden dene',
-	},
+		fr: 'Réessaye',
+	}
 	back: {
 		en: 'Back',
 		de: 'Zurück',
@@ -981,6 +1057,7 @@ export const trans = {
 		pl: 'Cofnij',
 		zh: '返回',
 		tr: 'Geri',
+		fr: 'retour'
 	},
 	settings: {
 		en: 'Settings',
@@ -994,6 +1071,7 @@ export const trans = {
 		pl: 'Ustawienia',
 		zh: '设置',
 		tr: 'Ayarlar',
+		fr: 'Paramètres'.
 	},
 	on_ignore_list: {
 		en: 'Ignored',
@@ -1007,6 +1085,7 @@ export const trans = {
 		pl: 'Ignorowani',
 		zh: '已忽略',
 		tr: 'Görmezden geliniyor',
+		fr: 'ignoré',
 	},
 	close_friends: {
 		en: 'Close friends',
@@ -1017,6 +1096,7 @@ export const trans = {
 		it: 'Amici stretti',
 		tr: 'Yakın arkadaşlar',
 		pl: 'Bliscy znajomi',
+		fr: 'Amis proches',
 	},
 	friends: {
 		en: 'Friends',
@@ -1030,6 +1110,7 @@ export const trans = {
 		pl: 'Znajomi',
 		zh: '好友',
 		tr: 'Arkadaşlar',
+		fr: 'Amis',
 	},
 	friends_setting: {
 		en: 'Keep up to date on what your friends are listening to',
@@ -1042,6 +1123,7 @@ export const trans = {
 		pl: 'Sprawdź czego słuchają twoi znajomi',
 		zh: '实时关注好友的收听动态',
 		tr: 'Arkadaşlarının dinlediklerini takipte kal',
+		fr: 'Restez au courant de ce que vos amis écoutent.',
 	},
 	add_friends: {
 		en: 'Add close friends',
@@ -1052,6 +1134,7 @@ export const trans = {
 		it: 'Aggiungi amici stretti',
 		tr: 'Yakın arkadaşlara ekle',
 		pl: 'Dodaj znajomych',
+		fr: 'Ajouter aux amis proches',
 	},
 	edit_close_friends: {
 		en: 'Edit close friends',
@@ -1062,6 +1145,7 @@ export const trans = {
 		it: 'Modifica amici stretti',
 		tr: 'Yakın arkadaşları düzenle',
 		pl: 'Edytuj bliskich znajomych',
+		fr: 'Modifier les amis proches',
 	},
 	starred_friend: {
 		name: {
@@ -1076,6 +1160,7 @@ export const trans = {
 			pl: 'Ulubieni znajomi',
 			zh: '特别关注',
 			tr: 'Yıldızlanmış arkadaşlar',
+			fr: 'Amis favoris,'
 		},
 		body: {
 			en: 'View their scrobbles alongside yours at all times',
@@ -1088,6 +1173,7 @@ export const trans = {
 			pl: 'Zawsze wyświetlaj ich scrobbles łącznie z twoimi',
 			zh: '随时将他们的 Scrobble 记录与你的并列显示',
 			tr: 'Her zaman benim skroplamalarımla görüntüle',
+			fr: 'Visualizes leurs scrobbles, ainsi que les vôtres, à tout moment',
 		},
 		notice: {
 			en: 'Not seeing the options you’re after? Fill out your friends list in the settings.',
@@ -1100,6 +1186,7 @@ export const trans = {
 			pl: 'Nie ma czego szukasz? Wypełnij swoją listę znajomych w ustawieniach.',
 			zh: '没有看到想要的选项？请在设置中完善你的好友列表。',
 			tr: 'Aradığın seçenekleri göremiyor musun? Ayarlarda arkadaş listeni doldurmayı dene.',
+			fr: 'Vous ne trouvez pas les options que vous recherchez? Remplissez votre liste d’amis dans les paramètres',
 		},
 	},
 	friend_difference: {
@@ -1111,6 +1198,8 @@ export const trans = {
 		it: 'Gli amici stretti sono un sistema di bleh che ti permette di rimanere aggiornato sulla cronologia di ascolto dei tuoi amici, senza influenzare la tua lista di follower.',
 		tr: 'Yakın arkadaşlar, arkadaşlarının dinleme geçmişini takipte kalmanı yarayan bir bleh sistemidir. Takip ettiklerin’e değişiklikte bulunmaz.',
 		pl: 'Bliscy znajomi to system, który pozwala śledzić historię odtwarzania utworów przez znajomych, ale nie ma wpływu na listę obserwowanych.',
+		fr: 'Amis proches est un système de bleh qui vous permet de suivre l’historique d’écoute de vos amis, elle n’a aucune influence sur votre liste d’abonnements.'
+
 	},
 	friend_difference_min: {
 		en: 'bleh-only',
@@ -1121,6 +1210,7 @@ export const trans = {
 		it: 'solo su bleh',
 		tr: 'bleh’e özel',
 		pl: 'Tylko bleh',
+		fr: 'bleh seulement',
 	},
 	add_as_friend: {
 		en: 'Add as close friend',
@@ -1131,6 +1221,7 @@ export const trans = {
 		it: 'Aggiungi come amico stretto',
 		tr: 'Yakın arkadaş olarak ekle',
 		pl: 'Dodaj jako bliskiego znajomego',
+		fr: 'Ajouter comme ami proche',
 	},
 	remove_friend: {
 		name: {
@@ -1142,6 +1233,7 @@ export const trans = {
 			it: 'Rimuovi amico stretto',
 			tr: 'Yakın arkadaşlıktan çıkar',
 			pl: 'Usuń bliskiego znajomego',
+			fr: 'Supprimer ami proche',
 		},
 		body: {
 			en: 'Continue removing {u} as a close friend? (bleh-only)',
@@ -1151,6 +1243,7 @@ export const trans = {
 			es: '¿Continuar y remover a {u} como amigo cercano? (Solo en bleh)',
 			it: 'Vuoi continuare a rimuovere {u} come amico stretto? (solo su bleh)',
 			pl: 'Czy dalej chcesz usunąć {u} z listy bliskich znajomych? (tylko „bleh”)',
+			fr: 'Continuez à retirer {u} de vos amis proches? (bleh seulement)'
 		},
 	},
 	added_as_friend: {
@@ -1162,6 +1255,7 @@ export const trans = {
 		it: 'Amico stretto aggiunto',
 		tr: 'Yakın arkadaş eklendi',
 		pl: 'Dodano jako bliskiego znajomego',
+		fr: 'Ami proche ajouté',
 	},
 	removed_friend: {
 		en: 'Removed close friend',
@@ -1172,6 +1266,7 @@ export const trans = {
 		it: 'Amico stretto rimosso',
 		tr: 'Yakın arkadaşlıktan çıkarıldı',
 		pl: 'Usunięto bliskiego znajomego',
+		fr: 'Ami proche supprimé',
 	},
 	added_star: {
 		en: 'Added star status',
@@ -1183,6 +1278,7 @@ export const trans = {
 		ru: 'Добавлены в избранное',
 		pl: 'Dodano do ulubionych',
 		zh: '已设为特别关注',
+		fr: 'Ajouté aux favoris',
 	},
 	add_as_starred_friend: {
 		en: 'Star friend',
@@ -1194,6 +1290,7 @@ export const trans = {
 		ru: 'Добавить друга в избранное',
 		pl: 'Oznacz znajomego jako ulubieni',
 		zh: '设为特别关注',
+		fr: 'Ami favori',
 	},
 	removed_star: {
 		en: 'Removed star status',
@@ -1205,6 +1302,7 @@ export const trans = {
 		ru: 'Удалены из избранного',
 		pl: 'Usunięto z ulubionych',
 		zh: '已取消特别关注',
+		fr: 'Ami favori supprimé',
 	},
 	remove_as_star_friend: {
 		en: 'Remove star status',
@@ -1216,6 +1314,7 @@ export const trans = {
 		ru: 'Удалить из избранного',
 		pl: 'Usuń z ulubionych',
 		zh: '取消特别关注',
+		fr: 'Retirer des favoris',
 	},
 	aka: {
 		en: 'aka.',
@@ -1227,6 +1326,8 @@ export const trans = {
 		ru: 'он же',
 		pl: 'Znani również jako',
 		zh: '又名',
+		fr: 'Alias',
+	
 	},
 	account_pronouns: {
 		en: 'Pronouns',
@@ -1239,6 +1340,7 @@ export const trans = {
 		ru: 'местоимения',
 		pl: 'Zaimki',
 		zh: '代词',
+		fr: 'Pronoms',
 	},
 	account_creation: {
 		// dont translate to 'scrobbling since'
@@ -1250,6 +1352,7 @@ export const trans = {
 		it: 'Data di creazione dell’account',
 		ja: 'アカウント作成日',
 		pl: 'Data utworzenia konta',
+		fr: 'Date de création du compte',
 	},
 	account_scrobbling_since_replace: {
 		// copy this from last.fm 1:1 (including the space at the end if there)
@@ -1276,6 +1379,7 @@ export const trans = {
 		ru: 'Редактировать',
 		pl: 'Edytuj',
 		zh: '编辑',
+		fr: 'Modifier',
 	},
 	bulk_edit: {
 		// as in the Last.fm 'Bulk Edit' open-source extension
@@ -1288,6 +1392,7 @@ export const trans = {
 		ru: 'Массовое редактирование',
 		pl: 'Edytuj masowo',
 		zh: '批量编辑',
+		fr: 'Modification en masse',
 	},
 	scrobble: {
 		en: 'Scrobble',
@@ -1299,6 +1404,7 @@ export const trans = {
 		ru: 'Скроббл',
 		pl: 'Scrobble',
 		zh: 'Scrobble',
+		fr: 'Scrobble',
 	},
 	scrobble_value: {
 		en: 'Scrobble {v}',
@@ -1309,6 +1415,7 @@ export const trans = {
 		pt: 'Scrobble {v}',
 		pl: 'Scrobble {v}',
 		zh: 'Scrobble {v}',
+		fr: 'Scrobble {v}',
 	},
 	average: {
 		// scrobble average
@@ -1322,6 +1429,7 @@ export const trans = {
 		ru: 'Среднее',
 		pl: 'Średnio',
 		zh: '平均',
+		fr: 'Moyenne',
 	},
 	scrobbles: {
 		en: 'Scrobbles',
@@ -1334,6 +1442,7 @@ export const trans = {
 		ru: 'Прослушивания',
 		pl: 'Scrobble',
 		zh: 'Scrobble',
+		fr: 'Scrobbles',
 	},
 	count_plays: {
 		// e.g. 20 plays in a music grid
@@ -1348,6 +1457,7 @@ export const trans = {
 		ru: '{c} прослушиваний', // problem with rus. language using different versions of same word for different number -- craw
 		pl: '{c} Scrobbles',
 		zh: '{c} 次播放',
+		fr: '{c} scrobbles',
 	},
 	count_tracks: {
 		// tracks on an album
@@ -1358,6 +1468,8 @@ export const trans = {
 		es: '{c} temas',
 		it: '{c} tracce',
 		pl: '{c} utworów',
+		fr: '{c} pistes',
+	
 	},
 	count_scrobbles: {
 		en: '{c} scrobbles',
@@ -1369,6 +1481,7 @@ export const trans = {
 		ru: '{c} скробблов', // same here -- craw
 		pl: '{c} scrobbli',
 		zh: '{c} 次 Scrobble',
+		fr: '{c} scrobbles',
 	},
 	listens: {
 		// base on native Last.fm ui
@@ -1381,6 +1494,7 @@ export const trans = {
 		ru: 'прослушивания',
 		zh: '音乐记录',
 		pl: 'Scrobbles',
+		fr: 'scrobbles',
 		count: {
 			en: '{c} listens',
 			de: '{c} Scrobbles',
@@ -1391,6 +1505,7 @@ export const trans = {
 			ru: '{c} прослушиваний', // and here -- craw
 			zh: '{c} 次播放',
 			pl: '{c} Scrobbles',
+			fr: '{c} scrobbles',
 		},
 	},
 	new_scrobble: {
@@ -1403,6 +1518,8 @@ export const trans = {
 		ru: 'Новый скроббл',
 		pl: 'Nowe scrobble',
 		zh: '新建 Scrobble',
+		fr: 'nouveau scrobble',
+
 	},
 	scrobble_failed: {
 		en: 'Scrobble could not be sent',
@@ -1414,6 +1531,7 @@ export const trans = {
 		ru: 'Не удалось отправить скроббл',
 		pl: 'Nie udało się wysłać scrobble',
 		zh: '无法发送 Scrobble',
+		fr: 'Le scrobble n’a pas pu être envoyé.',
 	},
 	scrobble_error_codes: {
 		// https://www.Last.fm/api/show/track.scrobble
